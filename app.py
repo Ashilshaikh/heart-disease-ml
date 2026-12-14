@@ -25,10 +25,8 @@ st.markdown(
 )
 
 st.markdown('<div class="eyebrow">HEART HEALTH&nbsp;&nbsp; / &nbsp;&nbsp;PERSONAL SCREENING</div>', unsafe_allow_html=True)
-st.markdown('<div class="hero">', unsafe_allow_html=True)
 st.title("A clearer picture of your heart health")
 st.markdown("<p>Share measurements from your health assessment to see a model generated estimate.</p>", unsafe_allow_html=True)
-st.markdown("</div>", unsafe_allow_html=True)
 st.caption("Educational screening only · Not a medical diagnosis or a substitute for care from a healthcare professional.")
 
 with st.form("assessment"):
