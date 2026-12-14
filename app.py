@@ -81,9 +81,10 @@ if submitted:
         prediction = model.predict(scaled_input)[0]
         st.subheader("Your screening result")
         if prediction == 1:
-            st.warning("The model indicates an elevated likelihood of heart disease. Discuss these results with a healthcare professional.")
+            st.warning("The information you entered matches patterns the model associates with heart disease. This is not a diagnosis. Please discuss the result with a healthcare professional.")
         else:
-            st.success("The model did not indicate elevated likelihood based on these inputs. This result does not rule out heart disease.")
+            st.success("Based on the information entered, the model did not flag a higher likelihood of heart disease.")
+            st.caption("This result cannot confirm that your heart is healthy or rule out heart disease. If you have symptoms or concerns, contact a healthcare professional.")
     except FileNotFoundError as error:
         st.error(f"A required model file is missing: {error.filename}. Please restore the model artifacts before using the assessment.")
     except Exception as error:
